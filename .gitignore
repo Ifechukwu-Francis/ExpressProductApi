@@ -4,6 +4,7 @@ node_modules/
 #environment variables
 .env
 .env.local
+.env.development.local
 
 #logs
 npm-debug.log*
